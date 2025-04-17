@@ -3456,6 +3456,7 @@ ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutt
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/abseil-cpp/absl/utility/utility.h
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/abseil-cpp/ci/absl_alternate_options.h
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/MODULE.bazel
+ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/aes/aes.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/asn1/a_bitstr.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/asn1/a_bool.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/asn1/a_d2i_fp.cc
@@ -3514,6 +3515,7 @@ ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutt
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/chacha/internal.h
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/cipher/derive_key.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/cipher/e_aesctrhmac.cc
+ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/cipher/e_aeseax.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/cipher/e_aesgcmsiv.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/cipher/e_chacha20poly1305.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/cipher/e_des.cc
@@ -3593,7 +3595,6 @@ ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutt
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/aes/key_wrap.cc.inc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/aes/mode_wrappers.cc.inc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/aes/ofb.cc.inc
-ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/aes/polyval.cc.inc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/bcm.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/bcm_interface.h
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/bn/add.cc.inc
@@ -3691,6 +3692,7 @@ ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutt
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/slhdsa/wots.h
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/tls/internal.h
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/tls/kdf.cc.inc
+ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/fuzzer_mode.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/hpke/hpke.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/hrss/asm/poly_rq_mul.S
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/hrss/hrss.cc
@@ -3737,10 +3739,10 @@ ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutt
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/forkunsafe.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/getentropy.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/getrandom_fillin.h
+ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/internal.h
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/ios.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/passive.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/rand.cc
-ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/sysrand_internal.h
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/trusty.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/urandom.cc
 ORIGIN: https://www.apache.org/licenses/LICENSE-2.0 referenced by ../../../flutter/third_party/boringssl/src/crypto/rand/windows.cc
@@ -4806,6 +4808,7 @@ FILE: ../../../flutter/third_party/boringssl/src/MODULE.bazel
 FILE: ../../../flutter/third_party/boringssl/src/MODULE.bazel.lock
 FILE: ../../../flutter/third_party/boringssl/src/PrivacyInfo.xcprivacy
 FILE: ../../../flutter/third_party/boringssl/src/build.json
+FILE: ../../../flutter/third_party/boringssl/src/crypto/aes/aes.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/asn1/a_bitstr.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/asn1/a_bool.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/asn1/a_d2i_fp.cc
@@ -4864,6 +4867,7 @@ FILE: ../../../flutter/third_party/boringssl/src/crypto/chacha/chacha.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/chacha/internal.h
 FILE: ../../../flutter/third_party/boringssl/src/crypto/cipher/derive_key.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/cipher/e_aesctrhmac.cc
+FILE: ../../../flutter/third_party/boringssl/src/crypto/cipher/e_aeseax.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/cipher/e_aesgcmsiv.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/cipher/e_chacha20poly1305.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/cipher/e_des.cc
@@ -4970,7 +4974,6 @@ FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/aes/internal.
 FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/aes/key_wrap.cc.inc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/aes/mode_wrappers.cc.inc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/aes/ofb.cc.inc
-FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/aes/polyval.cc.inc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/bcm.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/bcm_interface.h
 FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/bn/add.cc.inc
@@ -5197,6 +5200,7 @@ FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/slhdsa/wots.c
 FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/slhdsa/wots.h
 FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/tls/internal.h
 FILE: ../../../flutter/third_party/boringssl/src/crypto/fipsmodule/tls/kdf.cc.inc
+FILE: ../../../flutter/third_party/boringssl/src/crypto/fuzzer_mode.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/hmac/hmac_tests.txt
 FILE: ../../../flutter/third_party/boringssl/src/crypto/hpke/hpke.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/hpke/hpke_test_vectors.txt
@@ -5265,10 +5269,10 @@ FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/fork_detect.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/forkunsafe.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/getentropy.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/getrandom_fillin.h
+FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/internal.h
 FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/ios.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/passive.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/rand.cc
-FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/sysrand_internal.h
 FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/trusty.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/urandom.cc
 FILE: ../../../flutter/third_party/boringssl/src/crypto/rand/windows.cc
@@ -5392,12 +5396,12 @@ FILE: ../../../flutter/third_party/boringssl/src/decrepit/ssl/ssl_decrepit.cc
 FILE: ../../../flutter/third_party/boringssl/src/decrepit/x509/x509_decrepit.cc
 FILE: ../../../flutter/third_party/boringssl/src/decrepit/xts/xts.cc
 FILE: ../../../flutter/third_party/boringssl/src/docs/releasing.md
-FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aes-gcm-avx10-x86_64-apple.S
-FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aes-gcm-avx10-x86_64-linux.S
-FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aes-gcm-avx10-x86_64-win.asm
 FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aes-gcm-avx2-x86_64-apple.S
 FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aes-gcm-avx2-x86_64-linux.S
 FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aes-gcm-avx2-x86_64-win.asm
+FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aes-gcm-avx512-x86_64-apple.S
+FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aes-gcm-avx512-x86_64-linux.S
+FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aes-gcm-avx512-x86_64-win.asm
 FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aesni-gcm-x86_64-apple.S
 FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aesni-gcm-x86_64-linux.S
 FILE: ../../../flutter/third_party/boringssl/src/gen/bcm/aesni-gcm-x86_64-win.asm
@@ -48554,27 +48558,6 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ====================================================================================================
 
 ====================================================================================================
-LIBRARY: boringssl
-ORIGIN: ../../../flutter/third_party/boringssl/src/crypto/cipher/e_aeseax.cc
-TYPE: LicenseType.unknown
-FILE: ../../../flutter/third_party/boringssl/src/crypto/cipher/e_aeseax.cc
-----------------------------------------------------------------------------------------------------
-Copyright (c) 2025, Google Inc.
-
-Permission to use, copy, modify, and/or distribute this software for any
-purpose with or without fee is hereby granted, provided that the above
-copyright notice and this permission notice appear in all copies.
-
-THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
-WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
-MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
-SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
-WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION
-OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN
-CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
-====================================================================================================
-
-====================================================================================================
 LIBRARY: icu
 ORIGIN: ../../../flutter/third_party/icu/source/i18n/decNumber.h (with ../../../flutter/third_party/icu/LICENSE)
 TYPE: LicenseType.unknown
@@ -50791,6 +50774,7 @@ ORIGIN: ../../../flutter/display_list/effects/image_filters/dl_matrix_image_filt
 ORIGIN: ../../../flutter/display_list/effects/image_filters/dl_matrix_image_filter.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/display_list/effects/image_filters/dl_runtime_effect_image_filter.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/display_list/effects/image_filters/dl_runtime_effect_image_filter.h + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/display_list/geometry/dl_geometry_conversions.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/display_list/geometry/dl_geometry_types.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/display_list/geometry/dl_path.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/display_list/geometry/dl_path.h + ../../../flutter/LICENSE
@@ -51150,8 +51134,6 @@ ORIGIN: ../../../flutter/impeller/core/formats.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/core/host_buffer.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/core/host_buffer.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/core/idle_waiter.h + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/impeller/core/platform.cc + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/impeller/core/platform.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/core/range.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/core/range.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/core/raw_ptr.cc + ../../../flutter/LICENSE
@@ -51256,6 +51238,7 @@ ORIGIN: ../../../flutter/impeller/entity/contents/line_contents.cc + ../../../fl
 ORIGIN: ../../../flutter/impeller/entity/contents/line_contents.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/contents/linear_gradient_contents.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/contents/linear_gradient_contents.h + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/entity/contents/pipelines.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/contents/radial_gradient_contents.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/contents/radial_gradient_contents.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/contents/runtime_effect_contents.cc + ../../../flutter/LICENSE
@@ -51268,6 +51251,8 @@ ORIGIN: ../../../flutter/impeller/entity/contents/sweep_gradient_contents.cc + .
 ORIGIN: ../../../flutter/impeller/entity/contents/sweep_gradient_contents.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/contents/text_contents.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/contents/text_contents.h + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/entity/contents/text_shadow_cache.cc + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/entity/contents/text_shadow_cache.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/contents/texture_contents.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/contents/texture_contents.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/contents/tiled_texture_contents.cc + ../../../flutter/LICENSE
@@ -51323,7 +51308,9 @@ ORIGIN: ../../../flutter/impeller/entity/shaders/blending/framebuffer_blend.frag
 ORIGIN: ../../../flutter/impeller/entity/shaders/blending/framebuffer_blend.vert + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/shaders/blending/porter_duff_blend.frag + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/shaders/blending/porter_duff_blend.vert + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/impeller/entity/shaders/blending/vertices_uber.frag + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/entity/shaders/blending/vertices_uber.glsl + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/entity/shaders/blending/vertices_uber_1.frag + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/entity/shaders/blending/vertices_uber_2.frag + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/shaders/clip.frag + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/shaders/clip.vert + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/entity/shaders/downsample.glsl + ../../../flutter/LICENSE
@@ -51393,6 +51380,7 @@ ORIGIN: ../../../flutter/impeller/geometry/path_builder.cc + ../../../flutter/LI
 ORIGIN: ../../../flutter/impeller/geometry/path_builder.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/geometry/path_component.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/geometry/path_component.h + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/geometry/path_source.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/geometry/point.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/geometry/point.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/geometry/quaternion.cc + ../../../flutter/LICENSE
@@ -51515,8 +51503,6 @@ ORIGIN: ../../../flutter/impeller/renderer/backend/metal/formats_mtl.h + ../../.
 ORIGIN: ../../../flutter/impeller/renderer/backend/metal/formats_mtl.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/renderer/backend/metal/gpu_tracer_mtl.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/renderer/backend/metal/gpu_tracer_mtl.mm + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/impeller/renderer/backend/metal/lazy_drawable_holder.h + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/impeller/renderer/backend/metal/lazy_drawable_holder.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/renderer/backend/metal/pass_bindings_cache_mtl.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/renderer/backend/metal/pass_bindings_cache_mtl.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/renderer/backend/metal/pipeline_library_mtl.h + ../../../flutter/LICENSE
@@ -51717,6 +51703,8 @@ ORIGIN: ../../../flutter/impeller/shader_bundle/shader_bundle.fbs + ../../../flu
 ORIGIN: ../../../flutter/impeller/tessellator/c/tessellator.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/tessellator/c/tessellator.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/tessellator/dart/lib/tessellator.dart + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/tessellator/path_tessellator.cc + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/tessellator/path_tessellator.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/tessellator/tessellator.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/tessellator/tessellator.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/tessellator/tessellator_libtess.cc + ../../../flutter/LICENSE
@@ -51783,6 +51771,8 @@ ORIGIN: ../../../flutter/impeller/toolkit/interop/example_mtl.m + ../../../flutt
 ORIGIN: ../../../flutter/impeller/toolkit/interop/example_vk.c + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/toolkit/interop/formats.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/toolkit/interop/formats.h + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/toolkit/interop/glyph_info.cc + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/toolkit/interop/glyph_info.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/toolkit/interop/image_filter.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/toolkit/interop/image_filter.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/toolkit/interop/impeller.cc + ../../../flutter/LICENSE
@@ -51790,6 +51780,8 @@ ORIGIN: ../../../flutter/impeller/toolkit/interop/impeller.h + ../../../flutter/
 ORIGIN: ../../../flutter/impeller/toolkit/interop/impeller.hpp + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/toolkit/interop/impeller_c.c + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/toolkit/interop/impeller_cc.cc + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/toolkit/interop/line_metrics.cc + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/impeller/toolkit/interop/line_metrics.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/toolkit/interop/mask_filter.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/toolkit/interop/mask_filter.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/impeller/toolkit/interop/object.cc + ../../../flutter/LICENSE
@@ -52271,8 +52263,6 @@ ORIGIN: ../../../flutter/lib/web_ui/skwasm/filters.cpp + ../../../flutter/LICENS
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/fonts.cpp + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/helpers.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/image.cpp + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/lib/web_ui/skwasm/library_skwasm_multi_threaded.js + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/lib/web_ui/skwasm/library_skwasm_single_threaded.js + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/library_skwasm_support.js + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/paint.cpp + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/path.cpp + ../../../flutter/LICENSE
@@ -52282,8 +52272,6 @@ ORIGIN: ../../../flutter/lib/web_ui/skwasm/skwasm_support.h + ../../../flutter/L
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/string.cpp + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/surface.cpp + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/surface.h + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/lib/web_ui/skwasm/surface_mt.cpp + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/lib/web_ui/skwasm/surface_st.cpp + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/text/line_metrics.cpp + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/text/paragraph.cpp + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/lib/web_ui/skwasm/text/paragraph_builder.cpp + ../../../flutter/LICENSE
@@ -52804,6 +52792,9 @@ ORIGIN: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterResto
 ORIGIN: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterRestorationPluginTest.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSemanticsScrollView.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSemanticsScrollView.mm + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSharedApplication.h + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSharedApplication.mm + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSharedApplicationTest.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSpellCheckPlugin.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSpellCheckPlugin.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSpellCheckPluginTest.mm + ../../../flutter/LICENSE
@@ -52943,6 +52934,9 @@ ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterPla
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterPlatformViewControllerTest.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterRenderer.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterRenderer.mm + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterResizeSynchronizer.h + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterResizeSynchronizer.mm + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterResizeSynchronizerTest.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterSurface.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterSurface.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterSurfaceManager.h + ../../../flutter/LICENSE
@@ -52956,9 +52950,6 @@ ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTex
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTextInputSemanticsObjectTest.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTextureRegistrar.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTextureRegistrar.mm + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterThreadSynchronizer.h + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterThreadSynchronizer.mm + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterThreadSynchronizerTest.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTimeConverter.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTimeConverter.mm + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterUmbrellaImportTests.m + ../../../flutter/LICENSE
@@ -53218,6 +53209,11 @@ ORIGIN: ../../../flutter/shell/platform/linux/fl_binary_codec_test.cc + ../../..
 ORIGIN: ../../../flutter/shell/platform/linux/fl_binary_messenger.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_binary_messenger_private.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_binary_messenger_test.cc + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/linux/fl_compositor.cc + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/linux/fl_compositor.h + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/linux/fl_compositor_opengl.cc + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/linux/fl_compositor_opengl.h + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/linux/fl_compositor_opengl_test.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_dart_project.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_dart_project_private.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_dart_project_test.cc + ../../../flutter/LICENSE
@@ -53277,6 +53273,8 @@ ORIGIN: ../../../flutter/shell/platform/linux/fl_mouse_cursor_channel.cc + ../..
 ORIGIN: ../../../flutter/shell/platform/linux/fl_mouse_cursor_channel.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_mouse_cursor_handler.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_mouse_cursor_handler.h + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/linux/fl_opengl_manager.cc + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/linux/fl_opengl_manager.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_pixel_buffer_texture.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_pixel_buffer_texture_private.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_pixel_buffer_texture_test.cc + ../../../flutter/LICENSE
@@ -53295,13 +53293,6 @@ ORIGIN: ../../../flutter/shell/platform/linux/fl_pointer_manager.h + ../../../fl
 ORIGIN: ../../../flutter/shell/platform/linux/fl_pointer_manager_test.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_renderable.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_renderable.h + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/shell/platform/linux/fl_renderer.cc + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/shell/platform/linux/fl_renderer.h + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/shell/platform/linux/fl_renderer_gdk.cc + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/shell/platform/linux/fl_renderer_gdk.h + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/shell/platform/linux/fl_renderer_headless.cc + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/shell/platform/linux/fl_renderer_headless.h + ../../../flutter/LICENSE
-ORIGIN: ../../../flutter/shell/platform/linux/fl_renderer_test.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_scrolling_manager.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_scrolling_manager.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_scrolling_manager_test.cc + ../../../flutter/LICENSE
@@ -53347,6 +53338,7 @@ ORIGIN: ../../../flutter/shell/platform/linux/fl_view.cc + ../../../flutter/LICE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_view_accessible.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_view_accessible.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_view_accessible_test.cc + ../../../flutter/LICENSE
+ORIGIN: ../../../flutter/shell/platform/linux/fl_view_private.h + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_view_test.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_window_state_monitor.cc + ../../../flutter/LICENSE
 ORIGIN: ../../../flutter/shell/platform/linux/fl_window_state_monitor.h + ../../../flutter/LICENSE
@@ -53768,6 +53760,7 @@ FILE: ../../../flutter/display_list/effects/image_filters/dl_matrix_image_filter
 FILE: ../../../flutter/display_list/effects/image_filters/dl_matrix_image_filter.h
 FILE: ../../../flutter/display_list/effects/image_filters/dl_runtime_effect_image_filter.cc
 FILE: ../../../flutter/display_list/effects/image_filters/dl_runtime_effect_image_filter.h
+FILE: ../../../flutter/display_list/geometry/dl_geometry_conversions.h
 FILE: ../../../flutter/display_list/geometry/dl_geometry_types.h
 FILE: ../../../flutter/display_list/geometry/dl_path.cc
 FILE: ../../../flutter/display_list/geometry/dl_path.h
@@ -54127,8 +54120,6 @@ FILE: ../../../flutter/impeller/core/formats.h
 FILE: ../../../flutter/impeller/core/host_buffer.cc
 FILE: ../../../flutter/impeller/core/host_buffer.h
 FILE: ../../../flutter/impeller/core/idle_waiter.h
-FILE: ../../../flutter/impeller/core/platform.cc
-FILE: ../../../flutter/impeller/core/platform.h
 FILE: ../../../flutter/impeller/core/range.cc
 FILE: ../../../flutter/impeller/core/range.h
 FILE: ../../../flutter/impeller/core/raw_ptr.cc
@@ -54233,6 +54224,7 @@ FILE: ../../../flutter/impeller/entity/contents/line_contents.cc
 FILE: ../../../flutter/impeller/entity/contents/line_contents.h
 FILE: ../../../flutter/impeller/entity/contents/linear_gradient_contents.cc
 FILE: ../../../flutter/impeller/entity/contents/linear_gradient_contents.h
+FILE: ../../../flutter/impeller/entity/contents/pipelines.h
 FILE: ../../../flutter/impeller/entity/contents/radial_gradient_contents.cc
 FILE: ../../../flutter/impeller/entity/contents/radial_gradient_contents.h
 FILE: ../../../flutter/impeller/entity/contents/runtime_effect_contents.cc
@@ -54245,6 +54237,8 @@ FILE: ../../../flutter/impeller/entity/contents/sweep_gradient_contents.cc
 FILE: ../../../flutter/impeller/entity/contents/sweep_gradient_contents.h
 FILE: ../../../flutter/impeller/entity/contents/text_contents.cc
 FILE: ../../../flutter/impeller/entity/contents/text_contents.h
+FILE: ../../../flutter/impeller/entity/contents/text_shadow_cache.cc
+FILE: ../../../flutter/impeller/entity/contents/text_shadow_cache.h
 FILE: ../../../flutter/impeller/entity/contents/texture_contents.cc
 FILE: ../../../flutter/impeller/entity/contents/texture_contents.h
 FILE: ../../../flutter/impeller/entity/contents/tiled_texture_contents.cc
@@ -54300,7 +54294,9 @@ FILE: ../../../flutter/impeller/entity/shaders/blending/framebuffer_blend.frag
 FILE: ../../../flutter/impeller/entity/shaders/blending/framebuffer_blend.vert
 FILE: ../../../flutter/impeller/entity/shaders/blending/porter_duff_blend.frag
 FILE: ../../../flutter/impeller/entity/shaders/blending/porter_duff_blend.vert
-FILE: ../../../flutter/impeller/entity/shaders/blending/vertices_uber.frag
+FILE: ../../../flutter/impeller/entity/shaders/blending/vertices_uber.glsl
+FILE: ../../../flutter/impeller/entity/shaders/blending/vertices_uber_1.frag
+FILE: ../../../flutter/impeller/entity/shaders/blending/vertices_uber_2.frag
 FILE: ../../../flutter/impeller/entity/shaders/clip.frag
 FILE: ../../../flutter/impeller/entity/shaders/clip.vert
 FILE: ../../../flutter/impeller/entity/shaders/downsample.glsl
@@ -54370,6 +54366,7 @@ FILE: ../../../flutter/impeller/geometry/path_builder.cc
 FILE: ../../../flutter/impeller/geometry/path_builder.h
 FILE: ../../../flutter/impeller/geometry/path_component.cc
 FILE: ../../../flutter/impeller/geometry/path_component.h
+FILE: ../../../flutter/impeller/geometry/path_source.h
 FILE: ../../../flutter/impeller/geometry/point.cc
 FILE: ../../../flutter/impeller/geometry/point.h
 FILE: ../../../flutter/impeller/geometry/quaternion.cc
@@ -54492,8 +54489,6 @@ FILE: ../../../flutter/impeller/renderer/backend/metal/formats_mtl.h
 FILE: ../../../flutter/impeller/renderer/backend/metal/formats_mtl.mm
 FILE: ../../../flutter/impeller/renderer/backend/metal/gpu_tracer_mtl.h
 FILE: ../../../flutter/impeller/renderer/backend/metal/gpu_tracer_mtl.mm
-FILE: ../../../flutter/impeller/renderer/backend/metal/lazy_drawable_holder.h
-FILE: ../../../flutter/impeller/renderer/backend/metal/lazy_drawable_holder.mm
 FILE: ../../../flutter/impeller/renderer/backend/metal/pass_bindings_cache_mtl.h
 FILE: ../../../flutter/impeller/renderer/backend/metal/pass_bindings_cache_mtl.mm
 FILE: ../../../flutter/impeller/renderer/backend/metal/pipeline_library_mtl.h
@@ -54695,6 +54690,8 @@ FILE: ../../../flutter/impeller/shader_bundle/shader_bundle.fbs
 FILE: ../../../flutter/impeller/tessellator/c/tessellator.cc
 FILE: ../../../flutter/impeller/tessellator/c/tessellator.h
 FILE: ../../../flutter/impeller/tessellator/dart/lib/tessellator.dart
+FILE: ../../../flutter/impeller/tessellator/path_tessellator.cc
+FILE: ../../../flutter/impeller/tessellator/path_tessellator.h
 FILE: ../../../flutter/impeller/tessellator/tessellator.cc
 FILE: ../../../flutter/impeller/tessellator/tessellator.h
 FILE: ../../../flutter/impeller/tessellator/tessellator_libtess.cc
@@ -54763,6 +54760,8 @@ FILE: ../../../flutter/impeller/toolkit/interop/example_mtl.m
 FILE: ../../../flutter/impeller/toolkit/interop/example_vk.c
 FILE: ../../../flutter/impeller/toolkit/interop/formats.cc
 FILE: ../../../flutter/impeller/toolkit/interop/formats.h
+FILE: ../../../flutter/impeller/toolkit/interop/glyph_info.cc
+FILE: ../../../flutter/impeller/toolkit/interop/glyph_info.h
 FILE: ../../../flutter/impeller/toolkit/interop/image_filter.cc
 FILE: ../../../flutter/impeller/toolkit/interop/image_filter.h
 FILE: ../../../flutter/impeller/toolkit/interop/impeller.cc
@@ -54770,6 +54769,8 @@ FILE: ../../../flutter/impeller/toolkit/interop/impeller.h
 FILE: ../../../flutter/impeller/toolkit/interop/impeller.hpp
 FILE: ../../../flutter/impeller/toolkit/interop/impeller_c.c
 FILE: ../../../flutter/impeller/toolkit/interop/impeller_cc.cc
+FILE: ../../../flutter/impeller/toolkit/interop/line_metrics.cc
+FILE: ../../../flutter/impeller/toolkit/interop/line_metrics.h
 FILE: ../../../flutter/impeller/toolkit/interop/mask_filter.cc
 FILE: ../../../flutter/impeller/toolkit/interop/mask_filter.h
 FILE: ../../../flutter/impeller/toolkit/interop/object.cc
@@ -55253,8 +55254,6 @@ FILE: ../../../flutter/lib/web_ui/skwasm/filters.cpp
 FILE: ../../../flutter/lib/web_ui/skwasm/fonts.cpp
 FILE: ../../../flutter/lib/web_ui/skwasm/helpers.h
 FILE: ../../../flutter/lib/web_ui/skwasm/image.cpp
-FILE: ../../../flutter/lib/web_ui/skwasm/library_skwasm_multi_threaded.js
-FILE: ../../../flutter/lib/web_ui/skwasm/library_skwasm_single_threaded.js
 FILE: ../../../flutter/lib/web_ui/skwasm/library_skwasm_support.js
 FILE: ../../../flutter/lib/web_ui/skwasm/paint.cpp
 FILE: ../../../flutter/lib/web_ui/skwasm/path.cpp
@@ -55264,8 +55263,6 @@ FILE: ../../../flutter/lib/web_ui/skwasm/skwasm_support.h
 FILE: ../../../flutter/lib/web_ui/skwasm/string.cpp
 FILE: ../../../flutter/lib/web_ui/skwasm/surface.cpp
 FILE: ../../../flutter/lib/web_ui/skwasm/surface.h
-FILE: ../../../flutter/lib/web_ui/skwasm/surface_mt.cpp
-FILE: ../../../flutter/lib/web_ui/skwasm/surface_st.cpp
 FILE: ../../../flutter/lib/web_ui/skwasm/text/line_metrics.cpp
 FILE: ../../../flutter/lib/web_ui/skwasm/text/paragraph.cpp
 FILE: ../../../flutter/lib/web_ui/skwasm/text/paragraph_builder.cpp
@@ -55799,6 +55796,9 @@ FILE: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterRestora
 FILE: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterRestorationPluginTest.mm
 FILE: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSemanticsScrollView.h
 FILE: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSemanticsScrollView.mm
+FILE: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSharedApplication.h
+FILE: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSharedApplication.mm
+FILE: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSharedApplicationTest.mm
 FILE: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSpellCheckPlugin.h
 FILE: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSpellCheckPlugin.mm
 FILE: ../../../flutter/shell/platform/darwin/ios/framework/Source/FlutterSpellCheckPluginTest.mm
@@ -55943,6 +55943,11 @@ FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterPlatf
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterPlatformViewControllerTest.mm
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterRenderer.h
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterRenderer.mm
+FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterResizeSynchronizer.h
+FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterResizeSynchronizer.mm
+FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterResizeSynchronizerTest.mm
+FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterRunLoop.h
+FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterRunLoop.mm
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterSurface.h
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterSurface.mm
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterSurfaceManager.h
@@ -55956,9 +55961,6 @@ FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTextI
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTextInputSemanticsObjectTest.mm
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTextureRegistrar.h
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTextureRegistrar.mm
-FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterThreadSynchronizer.h
-FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterThreadSynchronizer.mm
-FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterThreadSynchronizerTest.mm
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTimeConverter.h
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterTimeConverter.mm
 FILE: ../../../flutter/shell/platform/darwin/macos/framework/Source/FlutterUmbrellaImportTests.m
@@ -56226,6 +56228,11 @@ FILE: ../../../flutter/shell/platform/linux/fl_binary_codec_test.cc
 FILE: ../../../flutter/shell/platform/linux/fl_binary_messenger.cc
 FILE: ../../../flutter/shell/platform/linux/fl_binary_messenger_private.h
 FILE: ../../../flutter/shell/platform/linux/fl_binary_messenger_test.cc
+FILE: ../../../flutter/shell/platform/linux/fl_compositor.cc
+FILE: ../../../flutter/shell/platform/linux/fl_compositor.h
+FILE: ../../../flutter/shell/platform/linux/fl_compositor_opengl.cc
+FILE: ../../../flutter/shell/platform/linux/fl_compositor_opengl.h
+FILE: ../../../flutter/shell/platform/linux/fl_compositor_opengl_test.cc
 FILE: ../../../flutter/shell/platform/linux/fl_dart_project.cc
 FILE: ../../../flutter/shell/platform/linux/fl_dart_project_private.h
 FILE: ../../../flutter/shell/platform/linux/fl_dart_project_test.cc
@@ -56285,6 +56292,8 @@ FILE: ../../../flutter/shell/platform/linux/fl_mouse_cursor_channel.cc
 FILE: ../../../flutter/shell/platform/linux/fl_mouse_cursor_channel.h
 FILE: ../../../flutter/shell/platform/linux/fl_mouse_cursor_handler.cc
 FILE: ../../../flutter/shell/platform/linux/fl_mouse_cursor_handler.h
+FILE: ../../../flutter/shell/platform/linux/fl_opengl_manager.cc
+FILE: ../../../flutter/shell/platform/linux/fl_opengl_manager.h
 FILE: ../../../flutter/shell/platform/linux/fl_pixel_buffer_texture.cc
 FILE: ../../../flutter/shell/platform/linux/fl_pixel_buffer_texture_private.h
 FILE: ../../../flutter/shell/platform/linux/fl_pixel_buffer_texture_test.cc
@@ -56303,13 +56312,6 @@ FILE: ../../../flutter/shell/platform/linux/fl_pointer_manager.h
 FILE: ../../../flutter/shell/platform/linux/fl_pointer_manager_test.cc
 FILE: ../../../flutter/shell/platform/linux/fl_renderable.cc
 FILE: ../../../flutter/shell/platform/linux/fl_renderable.h
-FILE: ../../../flutter/shell/platform/linux/fl_renderer.cc
-FILE: ../../../flutter/shell/platform/linux/fl_renderer.h
-FILE: ../../../flutter/shell/platform/linux/fl_renderer_gdk.cc
-FILE: ../../../flutter/shell/platform/linux/fl_renderer_gdk.h
-FILE: ../../../flutter/shell/platform/linux/fl_renderer_headless.cc
-FILE: ../../../flutter/shell/platform/linux/fl_renderer_headless.h
-FILE: ../../../flutter/shell/platform/linux/fl_renderer_test.cc
 FILE: ../../../flutter/shell/platform/linux/fl_scrolling_manager.cc
 FILE: ../../../flutter/shell/platform/linux/fl_scrolling_manager.h
 FILE: ../../../flutter/shell/platform/linux/fl_scrolling_manager_test.cc
@@ -56355,6 +56357,7 @@ FILE: ../../../flutter/shell/platform/linux/fl_view.cc
 FILE: ../../../flutter/shell/platform/linux/fl_view_accessible.cc
 FILE: ../../../flutter/shell/platform/linux/fl_view_accessible.h
 FILE: ../../../flutter/shell/platform/linux/fl_view_accessible_test.cc
+FILE: ../../../flutter/shell/platform/linux/fl_view_private.h
 FILE: ../../../flutter/shell/platform/linux/fl_view_test.cc
 FILE: ../../../flutter/shell/platform/linux/fl_window_state_monitor.cc
 FILE: ../../../flutter/shell/platform/linux/fl_window_state_monitor.h
@@ -63793,9 +63796,13 @@ PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
 
 ====================================================================================================
 LIBRARY: harfbuzz
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-coretext-shape.cc
 ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-coretext.cc
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-coretext.hh
 TYPE: LicenseType.unknown
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-coretext-shape.cc
 FILE: ../../../flutter/third_party/harfbuzz/src/hb-coretext.cc
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-coretext.hh
 ----------------------------------------------------------------------------------------------------
 Copyright © 2012,2013  Mozilla Foundation.
 Copyright © 2012,2013  Google, Inc.
@@ -65197,8 +65204,8 @@ ORIGIN: ../../../flutter/third_party/harfbuzz/src/graph/serialize.hh
 ORIGIN: ../../../flutter/third_party/harfbuzz/src/graph/split-helpers.hh
 ORIGIN: ../../../flutter/third_party/harfbuzz/src/graph/test-classdef-graph.cc
 ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-subset-accelerator.hh
-ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-subset-repacker.cc
-ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-subset-repacker.h
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-subset-serialize.cc
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-subset-serialize.h
 TYPE: LicenseType.unknown
 FILE: ../../../flutter/third_party/harfbuzz/src/graph/classdef-graph.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/graph/coverage-graph.hh
@@ -65212,8 +65219,8 @@ FILE: ../../../flutter/third_party/harfbuzz/src/graph/serialize.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/graph/split-helpers.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/graph/test-classdef-graph.cc
 FILE: ../../../flutter/third_party/harfbuzz/src/hb-subset-accelerator.hh
-FILE: ../../../flutter/third_party/harfbuzz/src/hb-subset-repacker.cc
-FILE: ../../../flutter/third_party/harfbuzz/src/hb-subset-repacker.h
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-subset-serialize.cc
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-subset-serialize.h
 ----------------------------------------------------------------------------------------------------
 Copyright © 2022  Google, Inc.
 
@@ -65329,10 +65336,12 @@ PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
 ====================================================================================================
 LIBRARY: harfbuzz
 ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-cplusplus.hh
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-geometry.hh
 ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-paint-extents.cc
 ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-paint-extents.hh
 TYPE: LicenseType.unknown
 FILE: ../../../flutter/third_party/harfbuzz/src/hb-cplusplus.hh
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-geometry.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/hb-paint-extents.cc
 FILE: ../../../flutter/third_party/harfbuzz/src/hb-paint-extents.hh
 ----------------------------------------------------------------------------------------------------
@@ -65540,6 +65549,130 @@ PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
 ====================================================================================================
 
 ====================================================================================================
+LIBRARY: harfbuzz
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/test-cff.cc
+TYPE: LicenseType.unknown
+FILE: ../../../flutter/third_party/harfbuzz/src/test-cff.cc
+----------------------------------------------------------------------------------------------------
+Copyright © 2024  David Corbett
+
+This is part of HarfBuzz, a text shaping library.
+
+Permission is hereby granted, without written agreement and without
+license or royalty fees, to use, copy, modify, and distribute this
+software and its documentation for any purpose, provided that the
+above copyright notice and the following two paragraphs appear in
+all copies of this software.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE TO ANY PARTY FOR
+DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES
+ARISING OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN
+IF THE COPYRIGHT HOLDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+THE COPYRIGHT HOLDER SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING,
+BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE.  THE SOFTWARE PROVIDED HEREUNDER IS
+ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
+PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+====================================================================================================
+
+====================================================================================================
+LIBRARY: harfbuzz
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-coretext-font.cc
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-ot-var-varc-table.hh
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-subset-instancer-iup.cc
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-subset-instancer-iup.hh
+TYPE: LicenseType.unknown
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-coretext-font.cc
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-ot-var-varc-table.hh
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-subset-instancer-iup.cc
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-subset-instancer-iup.hh
+----------------------------------------------------------------------------------------------------
+Copyright © 2024  Google, Inc.
+
+This is part of HarfBuzz, a text shaping library.
+
+Permission is hereby granted, without written agreement and without
+license or royalty fees, to use, copy, modify, and distribute this
+software and its documentation for any purpose, provided that the
+above copyright notice and the following two paragraphs appear in
+all copies of this software.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE TO ANY PARTY FOR
+DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES
+ARISING OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN
+IF THE COPYRIGHT HOLDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+THE COPYRIGHT HOLDER SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING,
+BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE.  THE SOFTWARE PROVIDED HEREUNDER IS
+ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
+PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+====================================================================================================
+
+====================================================================================================
+LIBRARY: harfbuzz
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-directwrite-font.cc
+TYPE: LicenseType.unknown
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-directwrite-font.cc
+----------------------------------------------------------------------------------------------------
+Copyright © 2025  Google, Inc.
+
+This is part of HarfBuzz, a text shaping library.
+
+Permission is hereby granted, without written agreement and without
+license or royalty fees, to use, copy, modify, and distribute this
+software and its documentation for any purpose, provided that the
+above copyright notice and the following two paragraphs appear in
+all copies of this software.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE TO ANY PARTY FOR
+DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES
+ARISING OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN
+IF THE COPYRIGHT HOLDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+THE COPYRIGHT HOLDER SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING,
+BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE.  THE SOFTWARE PROVIDED HEREUNDER IS
+ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
+PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+====================================================================================================
+
+====================================================================================================
+LIBRARY: harfbuzz
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/hb-decycler.hh
+ORIGIN: ../../../flutter/third_party/harfbuzz/src/test-decycler.cc
+TYPE: LicenseType.unknown
+FILE: ../../../flutter/third_party/harfbuzz/src/hb-decycler.hh
+FILE: ../../../flutter/third_party/harfbuzz/src/test-decycler.cc
+----------------------------------------------------------------------------------------------------
+Copyright © 2025 Behdad Esfahbod
+
+This is part of HarfBuzz, a text shaping library.
+
+Permission is hereby granted, without written agreement and without
+license or royalty fees, to use, copy, modify, and distribute this
+software and its documentation for any purpose, provided that the
+above copyright notice and the following two paragraphs appear in
+all copies of this software.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE TO ANY PARTY FOR
+DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES
+ARISING OUT OF THE USE OF THIS SOFTWARE AND ITS DOCUMENTATION, EVEN
+IF THE COPYRIGHT HOLDER HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.
+
+THE COPYRIGHT HOLDER SPECIFICALLY DISCLAIMS ANY WARRANTIES, INCLUDING,
+BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS FOR A PARTICULAR PURPOSE.  THE SOFTWARE PROVIDED HEREUNDER IS
+ON AN "AS IS" BASIS, AND THE COPYRIGHT HOLDER HAS NO OBLIGATION TO
+PROVIDE MAINTENANCE, SUPPORT, UPDATES, ENHANCEMENTS, OR MODIFICATIONS.
+====================================================================================================
+
+====================================================================================================
 LIBRARY: glslang
 ORIGIN: ../../../flutter/third_party/vulkan-deps/glslang/src/glslang/Include/SpirvIntrinsics.h
 ORIGIN: ../../../flutter/third_party/vulkan-deps/glslang/src/glslang/MachineIndependent/SpirvIntrinsics.cpp
@@ -65594,21 +65727,6 @@ FILE: ../../../flutter/third_party/harfbuzz/.circleci/config.yml
 FILE: ../../../flutter/third_party/harfbuzz/.codecov.yml
 FILE: ../../../flutter/third_party/harfbuzz/harfbuzz.doap
 FILE: ../../../flutter/third_party/harfbuzz/meson_options.txt
-FILE: ../../../flutter/third_party/harfbuzz/perf/benchmark-font.cc
-FILE: ../../../flutter/third_party/harfbuzz/perf/benchmark-map.cc
-FILE: ../../../flutter/third_party/harfbuzz/perf/benchmark-ot.cc
-FILE: ../../../flutter/third_party/harfbuzz/perf/benchmark-set.cc
-FILE: ../../../flutter/third_party/harfbuzz/perf/benchmark-shape.cc
-FILE: ../../../flutter/third_party/harfbuzz/perf/benchmark-subset.cc
-FILE: ../../../flutter/third_party/harfbuzz/perf/fonts/Amiri-Regular.ttf
-FILE: ../../../flutter/third_party/harfbuzz/perf/fonts/NotoNastaliqUrdu-Regular.ttf
-FILE: ../../../flutter/third_party/harfbuzz/perf/fonts/Roboto-Regular.ttf
-FILE: ../../../flutter/third_party/harfbuzz/perf/texts/duployan.txt
-FILE: ../../../flutter/third_party/harfbuzz/perf/texts/en-thelittleprince.txt
-FILE: ../../../flutter/third_party/harfbuzz/perf/texts/en-words.txt
-FILE: ../../../flutter/third_party/harfbuzz/perf/texts/fa-thelittleprince.txt
-FILE: ../../../flutter/third_party/harfbuzz/perf/texts/fa-words.txt
-FILE: ../../../flutter/third_party/harfbuzz/perf/texts/hi-words.txt
 FILE: ../../../flutter/third_party/harfbuzz/src/ArabicPUASimplified.txt
 FILE: ../../../flutter/third_party/harfbuzz/src/ArabicPUATraditional.txt
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/Layout/GPOS/Anchor.hh
@@ -65665,18 +65783,21 @@ FILE: ../../../flutter/third_party/harfbuzz/src/OT/Layout/GSUB/SingleSubstFormat
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/Layout/GSUB/SingleSubstFormat2.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/Layout/GSUB/SubstLookup.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/Layout/GSUB/SubstLookupSubTable.hh
+FILE: ../../../flutter/third_party/harfbuzz/src/OT/Var/VARC/VARC.cc
+FILE: ../../../flutter/third_party/harfbuzz/src/OT/Var/VARC/VARC.hh
+FILE: ../../../flutter/third_party/harfbuzz/src/OT/Var/VARC/coord-setter.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/CompositeGlyph.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/Glyph.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/GlyphHeader.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/SimpleGlyph.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/SubsetGlyph.hh
-FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/VarCompositeGlyph.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/composite-iter.hh
-FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/coord-setter.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/glyf-helpers.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/glyf.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/loca.hh
 FILE: ../../../flutter/third_party/harfbuzz/src/OT/glyf/path-builder.hh
+FILE: ../../../flutter/third_party/harfbuzz/src/fontations/Cargo.lock
+FILE: ../../../flutter/third_party/harfbuzz/src/fontations/Cargo.toml
 FILE: ../../../flutter/third_party/harfbuzz/src/harfbuzz-cairo.pc.in
 FILE: ../../../flutter/third_party/harfbuzz/src/harfbuzz-config.cmake.in
 FILE: ../../../flutter/third_party/harfbuzz/src/harfbuzz-gobject.pc.in
@@ -65705,7 +65826,9 @@ FILE: ../../../flutter/third_party/harfbuzz/subprojects/cairo.wrap
 FILE: ../../../flutter/third_party/harfbuzz/subprojects/freetype2.wrap
 FILE: ../../../flutter/third_party/harfbuzz/subprojects/glib.wrap
 FILE: ../../../flutter/third_party/harfbuzz/subprojects/google-benchmark.wrap
+FILE: ../../../flutter/third_party/harfbuzz/subprojects/libffi.wrap
 FILE: ../../../flutter/third_party/harfbuzz/subprojects/ragel.wrap
+FILE: ../../../flutter/third_party/harfbuzz/xkcd.png
 ----------------------------------------------------------------------------------------------------
 HarfBuzz is licensed under the so-called "Old MIT" license.  Details follow.
 For parts of HarfBuzz that are licensed under different licenses see individual
@@ -78901,4 +79024,4 @@ freely, subject to the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 ====================================================================================================
 
-Total license count: 843
+Total license count: 846
